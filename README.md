@@ -87,6 +87,30 @@ npx bmad-method@alpha install
 npx bmad-method install
 ```
 
+#### Installing from a Fork or Local Clone
+
+If you're working with a fork or want to use features from a specific branch:
+
+```bash
+# Clone the fork
+git clone https://github.com/<username>/BMAD-METHOD.git
+cd BMAD-METHOD
+
+# Checkout the desired branch
+git checkout <branch-name>
+
+# Install dependencies
+npm install
+
+# Option 1: Run directly from your target project
+node /path/to/BMAD-METHOD/tools/bmad-npx-wrapper.js install
+
+# Option 2: Link globally, then install from any project
+npm link
+cd /path/to/your-project
+npx bmad-method install
+```
+
 ### 2. Initialize Your Project
 
 Load any agent in your IDE and run:
